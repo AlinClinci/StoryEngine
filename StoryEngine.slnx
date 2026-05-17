@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Story.Editor/Story.Editor.csproj" Id="980b4bf5-084b-42fb-8552-6ed48712ba56" />
+  <Project Path="Story.Engine/Story.Engine.csproj" Id="344668ab-d2eb-44bb-86e9-c471cd0745ed" />
+  <Project Path="Story.Model/Story.Model.csproj" Id="75447b9b-55ce-43a1-a096-4504bd6e4a92" />
+  <Project Path="Story.Persistence/Story.Persistence.csproj" Id="5d1cc972-c4d0-4154-848e-f93543fad72e" />
+  <Project Path="Story.Player/Story.Player.csproj" Id="4c98e5ff-89d9-4914-99db-aa3507657e9b" />
+</Solution>
